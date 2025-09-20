@@ -31,7 +31,7 @@ The simplest way to run VR-Cardiomics is by using Unity [2019.4.19f1](https://un
 
 *It is recommended to ignore update notifications from Unity in order to ensure that the application is processed as expected.*
 
-Start Unity 2018.4.23.f1 or later on the folder structure of the gitHub Repo. Ensure that zSpace is installed and running. For further information on zSpace setup [klick here](https://support.zspace.com/s/article/Setting-up-your-zSpace-Laptop-and-user-guide?language=en_US). Please note EOL of zSpace devices. 
+Start Unity 2018.4.23.f1 or later on the folder structure of the gitHub Repo. Ensure that zSpace is installed and running. For further information on zSpace setup [click here](https://support.zspace.com/s/article/Setting-up-your-zSpace-Laptop-and-user-guide?language=en_US). Please note EOL of zSpace devices. 
 
 <a name="plugin">In order</a> to run the code on zSpace in Unity import zSpace plugin. For zSpace Plugin information for Unity to support main features please see [here](https://developer.zspace.com/docs/unity3d-setup). 
 
@@ -66,7 +66,7 @@ Per default the first model will be automatically selected for values chosen fro
 Clicking the *Combined* button, the second object will be added as shown in the following:
 ![image](https://user-images.githubusercontent.com/79250095/135041794-ae3713b9-c9b6-44ff-b2a8-99811be2b178.png)
 
-Once a expression value from the [*Similar Genes (4)*](#menu) is selected, it will automatically be expressed on the new heartmodel to compare it with the first selection. 
+Once an expression value from the [*Similar Genes (4)*](#menu) is selected, it will automatically be expressed on the new heartmodel to compare it with the first selection. 
 
 ### <a name="explode">Explode Function</a>
 The explode function will expand the model based on its hierarchy. this feature might not work properly for custom objects. To toggle between the normal view and the exploded view press the [*Expand button (2)*](#menu).
@@ -79,11 +79,11 @@ VR-Cardiomics allows to present expression data either in absolute or in normali
 
 ### <a name="heatmap">How to use the heatmap comparison </a>
 
-The heatmap comparison is a useful feature to allow calculating the absolute differences of each piece of the object between two expression patterns. The feature will automatically calculate those differences and apply a new colourisation to the model regarding how big the differences in each selected piece are. To use the heatmap function just select an expression for both objects and then press the *Heatmap button* that automatically appears when selecting a expression value. (see [How to select an expression value](#selectExpression)).
+The heatmap comparison is a useful feature to allow calculating the absolute differences of each piece of the object between two expression patterns. The feature will automatically calculate those differences and apply a new colourisation to the model regarding how big the differences in each selected piece are. To use the heatmap function just select an expression for both objects and then press the *Heatmap button* that automatically appears when selecting an expression value. (see [How to select an expression value](#selectExpression)).
 
 ### Export data/images
 
-1. **Exporting Similar Expressions** → If an expression value is [selected](#selectExpression) a list of similar expressions will be calculated based on the selection. This list can be exported as a csv file using the export button on the [menu (5)](#menu). This CSV file is then saved in the Asset folder of Unity (blue) calles *SimilarGenes.txt*.
+1. **Exporting Similar Expressions** → If an expression value is [selected](#selectExpression) a list of similar expressions will be calculated based on the selection. This list can be exported as a csv file using the export button on the [menu (5)](#menu). This CSV file is then saved in the Asset folder of Unity (blue) called *SimilarGenes.txt*.
 2. **Logfile** → For each session a logfile will be created to keep track of everything you did during your session. This logfile is saved automatically on your local machine within the Assets folder of Unity (blue) called *SessionLog.txt*.
  ![zSpace_Files](https://user-images.githubusercontent.com/79250095/135043900-ec6df8b7-a55c-41b3-a181-f39a984ff93d.png) 
 
